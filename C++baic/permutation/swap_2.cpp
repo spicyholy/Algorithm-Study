@@ -17,6 +17,7 @@ int printV(vector<int> &v , int r)
 void make_permutation(int n , int r , int depth)
 {
 
+    vector<int> v = {1,2,3,4};
 
     if ( r == depth)
     {
@@ -34,7 +35,6 @@ void make_permutation(int n , int r , int depth)
 
 int main()
 {
-    vector<int> v = {1,2,3,4};
     make_permutation( 4 , 3 , 3);
 
     return 0;
